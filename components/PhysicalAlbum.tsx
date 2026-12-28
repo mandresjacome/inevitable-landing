@@ -90,22 +90,6 @@ export default function PhysicalAlbum() {
           </div>
         </div>
 
-        {/* Combo en definición */}
-        <div className="bg-gray-100 border-2 border-gray-400 rounded-2xl p-6 sm:p-8 mb-12">
-          <p className="text-sm font-bold text-gray-400 uppercase tracking-wide mb-4">
-            ✨ Combo Completo (En Definición)
-          </p>
-          <div className="grid sm:grid-cols-2 gap-3 text-gray-500">
-            <p>• Caja de presentación personalizada</p>
-            <p>• Sobre diseñado para las láminas</p>
-            <p>• Fixture de partidos del Mundial 2026</p>
-            <p>• Posible mug o cuadro temático</p>
-          </div>
-          <p className="text-xs text-gray-400 mt-4 italic">
-            Estamos perfeccionando cada detalle para que el regalo sea completo
-          </p>
-        </div>
-
         {/* Zona de entregas */}
         <div className="bg-gray-100 border-2 border-gray-900 text-gray-900 rounded-2xl p-6 mb-12 text-center">
           <p className="flex items-center justify-center gap-2 text-base sm:text-lg font-bold">
@@ -116,13 +100,8 @@ export default function PhysicalAlbum() {
           </p>
         </div>
 
-        {/* Precio y CTA */}
+        {/* CTA */}
         <div className="text-center px-4">
-          <div className="mb-8">
-            <p className="text-gray-600 text-sm sm:text-base mb-2 font-medium">Precio especial:</p>
-            <p className="text-4xl sm:text-5xl font-bold text-gray-900">{CONFIG.precioAlbum}</p>
-          </div>
-          
           <a
             href={getWhatsAppLink(CONFIG.whatsappMessageAlbum)}
             onClick={handleWhatsAppClick}

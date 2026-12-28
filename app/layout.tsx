@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://inevitable-landing.vercel.app';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://inevitable-landing-one.vercel.app';
 
 export const metadata: Metadata = {
   title: "Plantilla Álbum Día del Padre 2026 Mundial - Editable Canva | Inevitable",

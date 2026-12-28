@@ -85,7 +85,7 @@ export default function AboutUs() {
                 </div>
               </div>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Llegó a la vida de Inevitable, se enamoró por del proyecto y decidió quedarse para hacer equipo. Él es quien está detrás de la pantalla apoyando en las redes sociales, la tecnología y asegurándose de que todo funcione perfecto en el mundo digital.
+                Llegó a la vida de Inevitable, se enamoró del proyecto y decidió quedarse para hacer equipo. Él es quien está detrás de la pantalla apoyando en las redes sociales, la tecnología y asegurándose de que todo funcione perfecto en el mundo digital.
               </p>
               <a
                 href="https://www.instagram.com/mjacomeoficial/"

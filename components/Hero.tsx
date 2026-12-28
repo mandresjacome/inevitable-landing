@@ -1,5 +1,3 @@
-import CountdownTimer from './CountdownTimer';
-
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden bg-[#F5F3F0]">
@@ -24,14 +22,6 @@ export default function Hero() {
               Este Día del Padre 2026, celebra con un álbum personalizado temática Copa Mundial.
               22 láminas con tu familia + momentos históricos del fútbol.
             </p>
-
-            {/* Countdown compacto */}
-            <div className="py-4">
-              <p className="text-sm text-gray-500 uppercase tracking-wide mb-3 font-semibold">
-                Cuenta regresiva 🏆
-              </p>
-              <CountdownTimer />
-            </div>
 
             {/* CTAs - Botones orgánicos */}
             <div className="flex flex-col sm:flex-row gap-3 pt-4">

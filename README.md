@@ -69,7 +69,7 @@ public/og-image.jpg
 Crea un archivo `.env.local` en la raíz del proyecto:
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://inevitable-landing.vercel.app
+NEXT_PUBLIC_SITE_URL=https://inevitable-landing-one.vercel.app
 ```
 
 Reemplaza con tu dominio final cuando hagas deploy.

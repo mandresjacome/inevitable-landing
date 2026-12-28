@@ -186,7 +186,7 @@ Se está diseñando un combo que incluirá:
 Para modificaciones al sitio o dudas técnicas:
 - **Desarrollador:** Mario (mismo WhatsApp del negocio)
 - **Repo GitHub:** https://github.com/mandresjacome/inevitable-landing
-- **Deploy:** https://inevitable-landing.vercel.app
+- **Deploy:** https://inevitable-landing-one.vercel.app
 
 ---
 
